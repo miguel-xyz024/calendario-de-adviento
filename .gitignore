@@ -1,0 +1,11 @@
+Abrir calendario.html
+__pycache__/
+*.apk
+*.p12
+*.jks
+*.keystore
+*.idsig
+*.dpapi
+copia-calendario.json
+*-para-regalar.zip
+fotos/

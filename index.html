@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#354230">
+  <meta name="description" content="Un calendario de Adviento con 24 sorpresas para mi amor.">
+  <title>Para Mi amor · Calendario de Adviento</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="calendarioData.js"></script>
+  <script defer src="personalizacion.js"></script>
+  <script defer src="ilustraciones.js"></script>
+  <script defer src="juegos.js"></script>
+  <script defer src="editor.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header class="top shell">
+    <div class="stats" aria-label="Progreso del calendario">
+      <span id="hintStat" class="pill"></span><span id="openStat" class="pill"></span>
+    </div>
+    <div class="brand"><span class="brand-icon" aria-hidden="true">✦</span> <span>DIC<span class="brand-divider">/</span>01–24</span></div>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="mainTitle">
+      <span class="hero-spray left" aria-hidden="true"></span><span class="hero-spray right" aria-hidden="true"></span>
+      <div class="overline"><span></span> PARA <span></span></div>
+      <h1 id="mainTitle">Mi amor</h1>
+      <div id="heroEmojis" class="hero-emojis"></div>
+      <div id="subtitle" class="subtitle"></div>
+      <p id="dedication"></p>
+      <div id="signature" class="signature"></div>
+    </section>
+    <div class="grid-head">
+      <h2>Tus regalos</h2>
+      <span id="availability" aria-live="polite"></span>
+    </div>
+    <div id="calendar" class="calendar" aria-label="Calendario de 24 regalos"></div>
+    <footer class="footer">
+      <button id="editButton" class="quiet" type="button">Personalizar</button>
+      <button id="previewButton" class="quiet" type="button" aria-pressed="false">Modo vista previa</button>
+      <button id="installButton" class="quiet" type="button" hidden>Instalar app</button>
+    </footer>
+  </main>
+  <dialog id="dayDialog" class="dialog" aria-labelledby="dayTitle">
+    <div class="dialog-head">
+      <span id="dayNumber" class="day-number"></span>
+      <div><div id="dayType" class="game-type"></div><h2 id="dayTitle"></h2></div>
+      <button class="close" data-close type="button" aria-label="Cerrar regalo">×</button>
+    </div>
+    <div class="dialog-body">
+      <p id="dayMessage" class="letter"></p>
+      <section id="gameArea" class="game-area"></section>
+      <div id="dayActions" class="day-actions"><button id="hintButton" class="secondary" type="button">Usar pista 💡</button><span id="hintMessage" role="status"></span></div>
+    </div>
+  </dialog>
+  <dialog id="editor" class="dialog editor" aria-labelledby="editorTitle">
+    <div class="dialog-head">
+      <span class="day-number" aria-hidden="true">✎</span>
+      <div><h2 id="editorTitle">Personaliza tu calendario</h2></div>
+      <button class="close" data-close type="button" aria-label="Cerrar editor">×</button>
+    </div>
+    <div class="dialog-body">
+      <p class="editor-intro">Edita los textos, configura los juegos y añade una foto para cada día. Guarda tus cambios en este navegador o exporta el calendario para llevarlo a otro dispositivo.</p>
+      <form id="editForm">
+        <details>
+          <summary>Portada</summary>
+          <div id="coverFields" class="fields"></div>
+        </details>
+        <label class="field">Regalo que quieres editar<select id="editDay"></select></label>
+        <div id="dayFields" class="fields"></div>
+        <div id="gameFields" class="fields"></div>
+        <div id="photoField" class="fields"></div>
+        <div class="editor-actions">
+          <button class="primary" type="submit">Guardar cambios</button>
+          <button id="exportButton" class="secondary" type="button">Exportar calendario</button>
+          <button id="importButton" class="secondary" type="button">Importar copia</button>
+          <button id="shareButton" class="secondary" type="button">Crear versión para regalar</button>
+          <input id="importFile" type="file" accept=".json,application/json" hidden>
+        </div>
+        <p id="editStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </dialog>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>

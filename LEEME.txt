@@ -1,0 +1,21 @@
+CALENDARIO DE ADVIENTO · KIT PARA PERSONALIZAR
+
+1. Extrae este ZIP en una carpeta de tu computador. Abre «Abrir calendario.html»
+   en una versión reciente de Chrome o Edge.
+2. Pulsa «Personalizar». Cambia la portada, el año, los títulos, las cartas y
+   los retos. Sube tus fotos desde el computador. Usa «Modo vista previa»
+   para probar los 24 regalos antes de enviarlos.
+3. Cuando esté listo, abre «Personalizar» y pulsa «Generar APK para Android».
+   El navegador descargará «Calendario-de-Adviento.apk». Comparte ese archivo.
+4. En el celular Android, abre el APK desde Archivos y toca Instalar. Si aparece
+   un aviso, permite la instalación desde la app que está abriendo el archivo.
+
+El editor y el generador funcionan en el computador sin servidor ni
+herramientas adicionales. El APK abre sin conexión, empieza con 0 regalos
+completados y trae las fotos originales que subiste.
+
+Usa «Exportar calendario» para guardar una copia editable JSON de tus textos
+y fotos. Se restaura con «Importar copia». Conserva el mismo navegador y la
+misma carpeta para reutilizar la firma si quieres actualizar un APK ya instalado.
+Cada APK de este kit usa el mismo nombre en el celular, «Calendario de Adviento».
+El nombre que escribas en la portada aparece dentro de la app.

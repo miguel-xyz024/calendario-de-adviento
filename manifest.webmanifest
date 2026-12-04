@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Para Mi amor · Calendario de Adviento",
+  "short_name": "Mi amor",
+  "description": "24 sorpresas, una cada día de diciembre.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#354230",
+  "background_color": "#354230",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
